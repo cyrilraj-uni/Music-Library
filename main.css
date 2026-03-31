@@ -1,0 +1,46 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(login.jpg);
+    background-size: cover;   /* better than 100% for responsiveness */
+    background-repeat: no-repeat;
+    text-align: center;       /* centers inline content like text */
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #001f3d;
+    margin-bottom: 0.5rem;
+}
+
+.form {
+    background: rgba(222, 182, 182, 0.233);
+    padding: 1rem;
+    border-radius: 12px;
+    width: 320px;
+    margin: 20px auto;        /* centers the box horizontally */
+}
+
+.head {
+    background: rgba(255, 255, 255, 0.378);
+    padding: 1rem;
+    border-radius: 12px;
+    width: 320px;
+    margin: 20px auto;        /* centers the box horizontally */
+}
+
+.form div {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #393535;
+}
+
+.form div:has(input[type="radio"]) label {
+    display: inline-block;
+    margin-right: 10px;
+}
